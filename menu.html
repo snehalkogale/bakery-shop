@@ -1,0 +1,98 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Menu - Bakery</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{
+background:#111;
+color:white;
+}
+.card{
+transition:0.3s;
+}
+.card:hover{
+transform:scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container py-5 text-center">
+
+<h1 class="text-warning mb-4">Our Menu</h1>
+
+<!-- FILTER BUTTONS -->
+<button class="btn btn-warning m-2" onclick="filterMenu('all')">All</button>
+<button class="btn btn-outline-warning m-2" onclick="filterMenu('cake')">Cakes</button>
+<button class="btn btn-outline-warning m-2" onclick="filterMenu('pastry')">Pastries</button>
+<button class="btn btn-outline-warning m-2" onclick="filterMenu('bread')">Breads</button>
+
+<div class="row mt-4" id="menuItems">
+
+<!-- CAKE -->
+<div class="col-md-4 mb-4 menu-item cake">
+<div class="card bg-black text-white border-warning">
+<img src="images\cake\photo_6145569228568859107_x.jpg" class="card-img-top">
+<div class="card-body">
+<h5>Chocolate Cake</h5>
+<p>₹500</p>
+<a href="order.html" class="btn btn-warning">Order Now</a>
+</div>
+</div>
+</div>
+
+<!-- PASTRY -->
+<div class="col-md-4 mb-4 menu-item pastry">
+<div class="card bg-black text-white border-warning">
+<img src="images\pastries\strawberry.jpg" class="card-img-top">
+<div class="card-body">
+<h5>Strawberry Pastry</h5>
+<p>₹80</p>
+<a href="order.html" class="btn btn-warning">Order Now</a>
+</div>
+</div>
+</div>
+
+<!-- BREAD -->
+<div class="col-md-4 mb-4 menu-item bread">
+<div class="card bg-black text-white border-warning">
+<img src="images\bread\photo_6145569228568859121_m.jpg" class="card-img-top">
+<div class="card-body">
+<h5>Fresh Bread</h5>
+<p>₹40</p>
+<a href="order.html" class="btn btn-warning">Order Now</a>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<script>
+function filterMenu(category) {
+const items = document.querySelectorAll(".menu-item");
+
+items.forEach(item => {
+if (category === "all") {
+item.style.display = "block";
+} else {
+if (item.classList.contains(category)) {
+item.style.display = "block";
+} else {
+item.style.display = "none";
+}
+}
+});
+}
+</script>
+
+</body>
+</html>

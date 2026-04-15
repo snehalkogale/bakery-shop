@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us - Aayyangar Bakery</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-black shadow">
+  <div class="container">
+    <a class="navbar-brand text-warning fw-bold" href="index.html">🍰 Aayyangar Bakery</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navBar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navBar">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="special-offer.html">Offers</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="contact-hero text-center text-white d-flex align-items-center">
+  <div class="container">
+    <h1 class="display-4 text-warning fw-bold">Contact Us</h1>
+    <p class="lead">We would love to hear from you!</p>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="py-5 bg-dark text-white">
+  <div class="container">
+    <div class="row">
+
+      <!-- Contact Form -->
+<div class="col-md-6 mb-4">
+  <div class="card bg-black border-warning p-4 shadow-lg">
+    <h4 class="text-warning mb-4">Send Message</h4>
+
+   <form onsubmit="sendToWhatsApp(); return false;">
+
+<div class="mb-3">
+<input type="text" id="name" class="form-control" placeholder="Your Name" required>
+</div>
+
+<div class="mb-3">
+<input type="email" id="email" class="form-control" placeholder="Your Email" required>
+</div>
+
+<div class="mb-3">
+<textarea id="message" class="form-control" rows="4" placeholder="Your Message" required></textarea>
+</div>
+
+<button onclick="sendToWhatsApp()" class="btn btn-warning w-100">
+Send Message
+</button>
+</form>
+  </div>
+</div>
+      <!-- Contact Info -->
+      <div class="col-md-6">
+        <div class="card bg-black border-warning p-4 shadow-lg h-100">
+          <h4 class="text-warning mb-4">Visit Aayyangar Bakery</h4>
+
+          <p><i class="bi bi-geo-alt-fill text-warning"></i> Vathar Tarf Vadgaon, Kolhapur</p>
+          <p><i class="bi bi-telephone-fill text-warning"></i>+917666991078</p>
+          <p><i class="bi bi-envelope-fill text-warning"></i> aayyangarbakery@gmail.com</p>
+          <p><i class="bi bi-clock-fill text-warning"></i> Mon–Sun: 9:00 AM – 10:00 PM</p>
+
+          <!-- Google Map -->
+          <div class="mt-4">
+            <iframe 
+              src="https://www.google.com/maps?q=Kolhapur&output=embed"
+              width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy">
+            </iframe>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-black text-center text-light py-3">
+  <p class="mb-0">© 2026 Aayyangar Bakery | Designed by Snehal</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JS -->
+<script src="script.js"></script>
+</body>
+</html>
+
